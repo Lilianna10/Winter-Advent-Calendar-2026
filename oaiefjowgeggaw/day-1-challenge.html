@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title class="title">December 1st Challenge</title>
+</head>
+<body>
+    <h1 class="header1">December 1st Challenge</h1>
+    <p class="headerNote">Welcome to the first challenge of the Winter Advent Calendar CTF! Your task is to answer all the questions and provide the correct flag.</p>
+
+    <!-- Challenge content -->
+    <h2 class="challenge-title">Challenge Description</h2>
+    <p class="challenge-description">This is a challenge to see if you have read the README.</p>
+
+    <!-- Questions -->
+    <h3 class="question">Question 1:</h3>
+    <p class="question-description">What is the acronym for Capture The Flag?</p>
+
+    <h3 class="question">Question 2:</h3>
+    <p class="question-description">What is the wrapper of the flag you need to find?</p>
+
+    <h3 class="question">Question 3:</h3>
+    <p class="question-description">Is AI prohibited from being used?</p>
+
+    <h3 class="question">Question 4:</h3>
+    <p class="question-description">TEMPORARY</p>
+
+    <h3 class="question">Question 5:</h3>
+    <p class="question-description">What is the flag hidden in the README?</p>
+
+    <!-- Button to submit the flag -->
+    <button class="submit-button" onclick="submitFlag()">Submit Flag</button>
+
+    <script>
+        // Function to handle flag submission
+        // If you found the flag in here, good job! It won't be this easy for the rest of the challenges :)
+        function submitFlag() {
+            const userFlag = prompt("Enter the flag:");
+            if (userFlag === "CYBER{i_r34d_tH3_R3ADM3}") {
+                alert("Congratulations! You've found the correct flag!");
+            } else {
+                alert("Incorrect flag. Please try again.");
+            }
+        }
+    </script>
+</body>
